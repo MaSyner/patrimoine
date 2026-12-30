@@ -1,14 +1,14 @@
 # Publication GitHub Pages et DNS Squarespace
 
-La publication est prévue dans le dépôt dédié MaSyner/patrimoine, sur la branche main. Le propriétaire doit confirmer explicitement le contenu exact à rendre public avant l’approbation du paquet, le premier commit de publication et le push.
+Le dossier est publié sur [patrimoine.syneria-studio.com](https://patrimoine.syneria-studio.com/) depuis le dépôt public [MaSyner/patrimoine](https://github.com/MaSyner/patrimoine). L’accès est direct. L’hébergement repose sur GitHub Pages et les runners standard GitHub Actions du dépôt public.
 
-## 1. Choisir le dépôt et vérifier l’offre
+## 1. Configuration en service
 
-1. Dans les paramètres GitHub du futur propriétaire du dépôt, consulter la rubrique de facturation et vérifier le nom de l’offre active. Vérifier aussi les politiques de l’organisation si elle est propriétaire.
-2. Avec GitHub Free, utiliser un dépôt public. Les offres GitHub qui incluent déjà Pages pour les dépôts privés permettent également ce choix. Le site Pages destiné à cette procédure est public dans les deux cas. [Compatibilité des offres GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
-3. Créer le dépôt distinct et utiliser `main` comme branche de publication. Dans le dépôt, ouvrir **Settings → Pages → Build and deployment → Source** et choisir **GitHub Actions**. Le workflow fournit l’artefact statique et utilise l’environnement `github-pages`. [Workflows GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+- Branche de publication `main` et source **GitHub Actions** dans **Settings → Pages**.
+- [Workflow de la première publication](https://github.com/MaSyner/patrimoine/actions/runs/52779785138) exécuté avec succès pour le commit `98827ab`.
+- Domaine personnalisé configuré sur GitHub, DNS valide et certificat actif. Les requêtes HTTP redirigent vers HTTPS.
 
-Le compte connecté MaSyner correspond au propriétaire demandé. Un dépôt public est compatible avec GitHub Free. Le projet peut être publié avec GitHub Free et un dépôt public, sous réserve des limites d’usage de GitHub Pages. [Limites de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
+Le propriétaire doit confirmer explicitement tout nouveau contenu personnel avant l’approbation du paquet et le push. Le dépôt public permet l’utilisation de GitHub Pages sur GitHub Free. [Offres compatibles](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
 
 ## 2. Valider le contenu public
 
@@ -19,10 +19,12 @@ Le compte connecté MaSyner correspond au propriétaire demandé. Un dépôt pub
 5. Exécuter `node scripts/build.js approve --confirm-public`, puis `pnpm build`. La première commande constitue la copie de publication. La seconde valide les empreintes des fichiers approuvés et génère `dist/`.
 6. Examiner les fichiers qui seront commités. Le code et la copie approuvée `publication/` peuvent être poussés vers le dépôt dédié. Conserver les originaux et le dossier local dans `private/`. Le workflow publie automatiquement les mises à jour approuvées poussées sur `main`. Sans fichier d’approbation, le workflow exécute les tests et omet le déploiement.
 
-## 3. Associer le domaine personnalisé
+## 3. Configuration DNS à conserver
+
+Le CNAME publié correspond déjà à la configuration ci-dessous. Ces étapes servent en cas de reconfiguration du domaine.
 
 1. Dans les paramètres du compte ou de l’organisation propriétaire, ouvrir **Pages → Add a domain** pour vérifier `patrimoine.syneria-studio.com` si le domaine applicable n’est pas déjà vérifié. GitHub affiche le nom et la valeur exacts du TXT. Ajouter ce TXT dans Squarespace puis utiliser **Verify** dans GitHub. [Vérification d’un domaine GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages).
-2. Dans **Settings → Pages** du dépôt, renseigner **Custom domain** avec `patrimoine.syneria-studio.com` et enregistrer. Relever le nom d’hôte GitHub Pages par défaut du propriétaire affiché par GitHub. La cible prend la forme `<propriétaire>.github.io`, avec la valeur exacte fournie par GitHub. Le fichier `CNAME` livré contient le domaine personnalisé. Le réglage GitHub Pages reste nécessaire pour un workflow personnalisé. [Configuration du domaine GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+2. Dans **Settings → Pages** du dépôt, renseigner **Custom domain** avec `patrimoine.syneria-studio.com` et enregistrer. Relever le nom d’hôte GitHub Pages par défaut du propriétaire affiché par GitHub. La cible de ce projet est `masyner.github.io`. Le fichier `CNAME` livré contient le domaine personnalisé. Le réglage GitHub Pages reste nécessaire pour un workflow personnalisé. [Configuration du domaine GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 3. Dans Squarespace, ouvrir **Domains → syneria-studio.com → DNS → DNS Settings → Custom Records → Add record**. Ajouter cet enregistrement pour le sous-domaine :
 
 | Champ | Valeur |
