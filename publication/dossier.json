@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30",
+  "outlook": null,
+  "borrower": {
+    "name": "Gyllis",
+    "introduction": null,
+    "experience": null,
+    "shortLetExperience": null,
+    "incomeStability": null,
+    "monthlyHouseholdExpenses": null,
+    "otherMonthlyDebt": null,
+    "portrait": null,
+    "employment": {
+      "employer": null,
+      "role": null,
+      "contract": null,
+      "since": null,
+      "currency": null,
+      "monthlyNet": null,
+      "annualNet": null,
+      "additionalMonthlyNet": null,
+      "additionalAnnualNet": null
+    },
+    "timeline": null,
+    "evidence": {}
+  },
+  "settings": {
+    "currency": "EUR",
+    "rentalIncomeWeight": null,
+    "actualMonth": null,
+    "actualYear": null,
+    "forecastYear": null,
+    "fx": null
+  },
+  "properties": [
+    {
+      "id": "bien-01",
+      "name": "Appartement La Chaussée Haut",
+      "location": "8 rue de la Chaussée, 25500 Morteau, France",
+      "type": "T2",
+      "currency": "EUR",
+      "area": 55,
+      "rooms": 2,
+      "acquiredAt": "2023-05",
+      "description": null,
+      "features": null,
+      "photos": [
+        {
+          "id": "sejour-cuisine",
+          "alt": "Séjour et cuisine ouverte",
+          "asset": "photo-1",
+          "smallWidth": 480,
+          "largeWidth": 1269,
+          "largeHeight": 1239
+        },
+        {
+          "id": "salon",
+          "alt": "Salon et meuble TV",
+          "asset": "photo-2",
+          "smallWidth": 480,
+          "largeWidth": 1048,
+          "largeHeight": 1501
+        },
+        {
+          "id": "chambre",
+          "alt": "Chambre",
+          "asset": "photo-3",
+          "smallWidth": 480,
+          "largeWidth": 1128,
+          "largeHeight": 1394
+        },
+        {
+          "id": "entree",
+          "alt": "Entrée et porte coulissante",
+          "asset": "photo-4",
+          "smallWidth": 480,
+          "largeWidth": 1129,
+          "largeHeight": 1393
+        },
+        {
+          "id": "salle-de-bains",
+          "alt": "Salle de bains",
+          "asset": "photo-5",
+          "smallWidth": 480,
+          "largeWidth": 1128,
+          "largeHeight": 1394
+        },
+        {
+          "id": "mosaique",
+          "alt": "Mosaïque des pièces de l’appartement",
+          "asset": "photo-6",
+          "smallWidth": 480,
+          "largeWidth": 1536,
+          "largeHeight": 1024
+        }
+      ],
+      "investment": {
+        "price": null,
+        "notary": null,
+        "agency": null,
+        "works": null,
+        "furniture": null,
+        "equity": null
+      },
+      "valuation": {
+        "current": 190000,
+        "date": null,
+        "source": "Valorisation confirmée par le propriétaire du dossier. Estimation justificative à joindre."
+      },
+      "loans": [
+        {
+          "id": "credit",
+          "bank": null,
+          "reportedAmount": null,
+          "reportedMonthlyPayment": 740,
+          "principal": null,
+          "rate": null,
+          "initialMonths": null,
+          "remainingMonths": null,
+          "remainingPrincipal": 120000,
+          "monthlyPrincipalInterest": null,
+          "monthlyInsurance": null,
+          "endsAt": null,
+          "balanceHistory": null
+        }
+      ],
+      "rental": {
+        "mode": null,
+        "type": "Location meublée",
+        "occupancy": null,
+        "reportedMonthlyGross": 1200,
+        "actualMonthlyGross": null,
+        "actualAnnualGross": null,
+        "forecastAnnualGross": null,
+        "monthlyDebtService": null,
+        "annualDebtService": null,
+        "monthlyExpenses": {
+          "condominium": null,
+          "propertyTax": null,
+          "insurance": null,
+          "management": null,
+          "maintenance": null,
+          "platformFees": null,
+          "shortLetFees": null,
+          "other": null
+        },
+        "annualExpenses": {
+          "condominium": null,
+          "propertyTax": null,
+          "insurance": null,
+          "management": null,
+          "maintenance": null,
+          "platformFees": null,
+          "shortLetFees": null,
+          "other": null
+        },
+        "monthlyHistory": null,
+        "annualHistory": null
+      },
+      "evidence": {
+        "valuation.current": {
+          "status": "estimated",
+          "date": null,
+          "source": "Valorisation confirmée par le propriétaire du dossier. Estimation justificative à joindre."
+        },
+        "loans.reportedMonthlyPayment": {
+          "status": "confirmed",
+          "date": null,
+          "source": "Mensualité confirmée par le propriétaire du dossier. Ventilation de l’assurance à renseigner."
+        },
+        "rental.reportedMonthlyGross": {
+          "status": "confirmed",
+          "date": null,
+          "source": "Loyer mensuel confirmé par le propriétaire du dossier. Historique d’encaissement à joindre."
+        },
+        "loans.remainingPrincipal": {
+          "status": "confirmed",
+          "date": null,
+          "source": "Capital restant dû confirmé par le propriétaire du dossier. Date de situation bancaire à joindre."
+        }
+      }
+    },
+    {
+      "id": "bien-02",
+      "name": "Appartement La Chaussée Bas",
+      "location": "8 rue de la Chaussée, 25500 Morteau, France",
+      "type": "T2",
+      "currency": "EUR",
+      "area": 40,
+      "rooms": 2,
+      "acquiredAt": "2023-05",
+      "description": null,
+      "features": null,
+      "photos": [
+        {
+          "id": "salon",
+          "alt": "Séjour et cuisine ouverte",
+          "asset": "photo-7",
+          "smallWidth": 480,
+          "largeWidth": 1463,
+          "largeHeight": 1075
+        },
+        {
+          "id": "salle-a-manger",
+          "alt": "Coin repas et salon",
+          "asset": "photo-8",
+          "smallWidth": 480,
+          "largeWidth": 1165,
+          "largeHeight": 1350
+        },
+        {
+          "id": "cuisine",
+          "alt": "Cuisine équipée",
+          "asset": "photo-9",
+          "smallWidth": 480,
+          "largeWidth": 1554,
+          "largeHeight": 1012
+        },
+        {
+          "id": "chambre",
+          "alt": "Chambre",
+          "asset": "photo-10",
+          "smallWidth": 480,
+          "largeWidth": 1053,
+          "largeHeight": 1493
+        },
+        {
+          "id": "salle-de-bains",
+          "alt": "Vasque et salle de bains",
+          "asset": "photo-11",
+          "smallWidth": 480,
+          "largeWidth": 990,
+          "largeHeight": 1589
+        },
+        {
+          "id": "douche",
+          "alt": "Douche et toilettes",
+          "asset": "photo-12",
+          "smallWidth": 480,
+          "largeWidth": 1128,
+          "largeHeight": 1394
+        },
+        {
+          "id": "mosaique",
+          "alt": "Mosaïque des pièces de l’appartement",
+          "asset": "photo-13",
+          "smallWidth": 480,
+          "largeWidth": 1600,
+          "largeHeight": 1060
+        }
+      ],
+      "investment": {
+        "price": null,
+        "notary": null,
+        "agency": null,
+        "works": null,
+        "furniture": null,
+        "equity": null
+      },
+      "valuation": {
+        "current": 160000,
+        "date": null,
+        "source": "Valorisation confirmée par le propriétaire du dossier. Estimation justificative à joindre."
+      },
+      "loans": [
+        {
+          "id": "credit",
+          "bank": null,
+          "reportedAmount": null,
+          "reportedMonthlyPayment": 380,
+          "principal": null,
+          "rate": null,
+          "initialMonths": null,
+          "remainingMonths": null,
+          "remainingPrincipal": 40000,
+          "monthlyPrincipalInterest": null,
+          "monthlyInsurance": null,
+          "endsAt": null,
+          "balanceHistory": null
+        }
+      ],
+      "rental": {
+        "mode": null,
+        "type": "Location meublée",
+        "occupancy": null,
+        "reportedMonthlyGross": 1000,
+        "actualMonthlyGross": null,
+        "actualAnnualGross": null,
+        "forecastAnnualGross": null,
+        "monthlyDebtService": null,
+        "annualDebtService": null,
+        "monthlyExpenses": {
+          "condominium": null,
+          "propertyTax": null,
+          "insurance": null,
+          "management": null,
+          "maintenance": null,
+          "platformFees": null,
+          "shortLetFees": null,
+          "other": null
+        },
+        "annualExpenses": {
+          "condominium": null,
+          "propertyTax": null,
+          "insurance": null,
+          "management": null,
+          "maintenance": null,
+          "platformFees": null,
+          "shortLetFees": null,
+          "other": null
+        },
+        "monthlyHistory": null,
+        "annualHistory": null
+      },
+      "evidence": {
+        "valuation.current": {
+          "status": "estimated",
+          "date": null,
+          "source": "Valorisation confirmée par le propriétaire du dossier. Estimation justificative à joindre."
+        },
+        "loans.reportedMonthlyPayment": {
+          "status": "confirmed",
+          "date": null,
+          "source": "Mensualité confirmée par le propriétaire du dossier. Ventilation de l’assurance à renseigner."
+        },
+        "rental.reportedMonthlyGross": {
+          "status": "confirmed",
+          "date": null,
+          "source": "Loyer mensuel confirmé par le propriétaire du dossier. Historique d’encaissement à joindre."
+        },
+        "loans.remainingPrincipal": {
+          "status": "confirmed",
+          "date": null,
+          "source": "Capital restant dû confirmé par le propriétaire du dossier. Date de situation bancaire à joindre."
+        }
+      }
+    },
+    {
+      "id": "bien-03",
+      "name": "Appartement Rue Neuve",
+      "location": "6 rue Neuve, 25500 Morteau, France",
+      "type": "T2",
+      "currency": "EUR",
+      "area": 47,
+      "rooms": 2,
+      "acquiredAt": "2020-01",
+      "description": null,
+      "features": [
+        "Garage",
+        "Cave"
+      ],
+      "photos": [
+        {
+          "id": "salon",
+          "alt": "Salon",
+          "asset": "photo-14",
+          "smallWidth": 480,
+          "largeWidth": 1461,
+          "largeHeight": 1077
+        },
+        {
+          "id": "sejour",
+          "alt": "Salle à manger et cuisine ouverte",
+          "asset": "photo-15",
+          "smallWidth": 480,
+          "largeWidth": 1481,
+          "largeHeight": 1062
+        },
+        {
+          "id": "salle-a-manger",
+          "alt": "Table de la salle à manger et cuisine",
+          "asset": "photo-16",
+          "smallWidth": 480,
+          "largeWidth": 1469,
+          "largeHeight": 1071
+        },
+        {
+          "id": "chambre",
+          "alt": "Chambre",
+          "asset": "photo-17",
+          "smallWidth": 480,
+          "largeWidth": 1494,
+          "largeHeight": 1053
+        },
+        {
+          "id": "salle-de-bains",
+          "alt": "Salle de bains et douche",
+          "asset": "photo-18",
+          "smallWidth": 480,
+          "largeWidth": 1495,
+          "largeHeight": 1052
+        },
+        {
+          "id": "toilettes",
+          "alt": "Toilettes et lave-mains",
+          "asset": "photo-19",
+          "smallWidth": 480,
+          "largeWidth": 1112,
+          "largeHeight": 1415
+        },
+        {
+          "id": "garage",
+          "alt": "Accès extérieur au garage motorisé",
+          "asset": "photo-20",
+          "smallWidth": 480,
+          "largeWidth": 1105,
+          "largeHeight": 1423
+        }
+      ],
+      "investment": {
+        "price": null,
+        "notary": null,
+        "agency": null,
+        "works": null,
+        "furniture": null,
+        "equity": null
+      },
+      "valuation": {
+        "current": 180000,
+        "date": null,
+        "source": "Valorisation confirmée par le propriétaire du dossier. Estimation justificative à joindre."
+      },
+      "loans": [
+        {
+          "id": "credit",
+          "bank": null,
+          "reportedAmount": null,
+          "reportedMonthlyPayment": 670,
+          "principal": null,
+          "rate": null,
+          "initialMonths": null,
+          "remainingMonths": null,
+          "remainingPrincipal": 100000,
+          "monthlyPrincipalInterest": null,
+          "monthlyInsurance": null,
+          "endsAt": null,
+          "balanceHistory": null
+        }
+      ],
+      "rental": {
+        "mode": null,
+        "type": "Location meublée",
+        "occupancy": null,
+        "reportedMonthlyGross": 950,
+        "actualMonthlyGross": null,
+        "actualAnnualGross": null,
+        "forecastAnnualGross": null,
+        "monthlyDebtService": null,
+        "annualDebtService": null,
+        "monthlyExpenses": {
+          "condominium": null,
+          "propertyTax": null,
+          "insurance": null,
+          "management": null,
+          "maintenance": null,
+          "platformFees": null,
+          "shortLetFees": null,
+          "other": null
+        },
+        "annualExpenses": {
+          "condominium": null,
+          "propertyTax": null,
+          "insurance": null,
+          "management": null,
+          "maintenance": null,
+          "platformFees": null,
+          "shortLetFees": null,
+          "other": null
+        },
+        "monthlyHistory": null,
+        "annualHistory": null
+      },
+      "evidence": {
+        "valuation.current": {
+          "status": "estimated",
+          "date": null,
+          "source": "Valorisation confirmée par le propriétaire du dossier. Estimation justificative à joindre."
+        },
+        "loans.reportedMonthlyPayment": {
+          "status": "confirmed",
+          "date": null,
+          "source": "Mensualité confirmée par le propriétaire du dossier. Ventilation de l’assurance à renseigner."
+        },
+        "rental.reportedMonthlyGross": {
+          "status": "confirmed",
+          "date": null,
+          "source": "Loyer mensuel confirmé par le propriétaire du dossier. Historique d’encaissement à joindre."
+        },
+        "loans.remainingPrincipal": {
+          "status": "confirmed",
+          "date": null,
+          "source": "Capital restant dû confirmé par le propriétaire du dossier. Date de situation bancaire à joindre."
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "category": "property",
+      "propertyId": "bien-01",
+      "onRequest": false
+    },
+    {
+      "category": "loans",
+      "propertyId": "bien-01",
+      "onRequest": false
+    },
+    {
+      "category": "valuation",
+      "propertyId": "bien-01",
+      "onRequest": false
+    },
+    {
+      "category": "rental",
+      "propertyId": "bien-01",
+      "onRequest": false
+    },
+    {
+      "category": "tax",
+      "propertyId": "bien-01",
+      "onRequest": false
+    },
+    {
+      "category": "property",
+      "propertyId": "bien-02",
+      "onRequest": false
+    },
+    {
+      "category": "loans",
+      "propertyId": "bien-02",
+      "onRequest": false
+    },
+    {
+      "category": "valuation",
+      "propertyId": "bien-02",
+      "onRequest": false
+    },
+    {
+      "category": "rental",
+      "propertyId": "bien-02",
+      "onRequest": false
+    },
+    {
+      "category": "tax",
+      "propertyId": "bien-02",
+      "onRequest": false
+    },
+    {
+      "category": "property",
+      "propertyId": "bien-03",
+      "onRequest": false
+    },
+    {
+      "category": "loans",
+      "propertyId": "bien-03",
+      "onRequest": false
+    },
+    {
+      "category": "valuation",
+      "propertyId": "bien-03",
+      "onRequest": false
+    },
+    {
+      "category": "rental",
+      "propertyId": "bien-03",
+      "onRequest": false
+    },
+    {
+      "category": "tax",
+      "propertyId": "bien-03",
+      "onRequest": false
+    }
+  ],
+  "review": {
+    "strengths": null,
+    "outlook": null,
+    "risks": [
+      "Joindre des tableaux d’amortissement datés et détailler les échéances, notamment l’assurance emprunteur.",
+      "Documenter les encaissements locatifs et confirmer le mode d’exploitation de chaque bien.",
+      "Joindre les estimations immobilières et renseigner les charges récurrentes avant d’établir le cashflow."
+    ]
+  }
+}

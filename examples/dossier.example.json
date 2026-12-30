@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": null,
+  "borrower": {
+    "name": null,
+    "introduction": null,
+    "portrait": null,
+    "employment": {
+      "employer": null,
+      "role": null,
+      "contract": null,
+      "since": null,
+      "currency": null,
+      "monthlyNet": null,
+      "annualNet": null,
+      "additionalMonthlyNet": null,
+      "additionalAnnualNet": null
+    },
+    "experience": null,
+    "shortLetExperience": null,
+    "timeline": null,
+    "monthlyHouseholdExpenses": null,
+    "otherMonthlyDebt": null,
+    "evidence": {},
+    "incomeStability": null
+  },
+  "settings": {
+    "currency": "EUR",
+    "fx": null,
+    "rentalIncomeWeight": null,
+    "actualMonth": null,
+    "actualYear": null,
+    "forecastYear": null
+  },
+  "properties": null,
+  "documents": null,
+  "outlook": null,
+  "review": {
+    "strengths": null,
+    "outlook": null,
+    "risks": null
+  }
+}
